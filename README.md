@@ -298,3 +298,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 325: improve accessibility tags -->
 <!-- build sync 326: add meta tags -->
 <!-- build sync 327: optimize next bundle -->
+<!-- build sync 328: tweak responsive breakpoints -->
