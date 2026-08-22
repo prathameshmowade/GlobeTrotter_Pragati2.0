@@ -126,3 +126,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 153: add storage middleware -->
 <!-- build sync 154: sync store state -->
 <!-- build sync 155: test state workflows -->
+<!-- build sync 156: setup supabase client -->
