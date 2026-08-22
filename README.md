@@ -191,3 +191,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 218: handle login errors -->
 <!-- build sync 219: build signup page -->
 <!-- build sync 220: add name input -->
+<!-- build sync 221: add confirm password -->
