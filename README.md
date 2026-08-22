@@ -293,3 +293,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 320: style public banner -->
 <!-- build sync 321: add error boundary -->
 <!-- build sync 322: implement not found -->
+<!-- build sync 323: optimize asset imports -->
