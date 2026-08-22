@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, Suspense } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { createClient } from '@/lib/supabase/client';
 import type { City } from '@/types';
@@ -16,7 +16,7 @@ import {
   Check,
 } from 'lucide-react';
 
-export default function CreateTripPage() {
+function CreateTripForm() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const initialPlace = searchParams.get('place') || '';
@@ -356,3 +356,18 @@ export default function CreateTripPage() {
     </div>
   );
 }
+
+export default function CreateTripPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="max-w-4xl mx-auto min-h-[400px] flex items-center justify-center">
+          <Loader2 className="w-8 h-8 animate-spin text-blue-600" />
+        </div>
+      }
+    >
+      <CreateTripForm />
+    </Suspense>
+  );
+}
+
