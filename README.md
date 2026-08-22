@@ -66,3 +66,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 93: clean helper exports -->
 <!-- build sync 94: benchmark formatting utils -->
 <!-- build sync 95: finalize core helpers -->
+<!-- build sync 96: create mock database -->
