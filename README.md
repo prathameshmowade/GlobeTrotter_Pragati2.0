@@ -211,3 +211,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 238: render upcoming events -->
 <!-- build sync 239: build explore page -->
 <!-- build sync 240: add search bar -->
+<!-- build sync 241: implement category filters -->
