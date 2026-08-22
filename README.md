@@ -164,3 +164,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 191: add mobile drawer -->
 <!-- build sync 192: create fluid background -->
 <!-- build sync 193: integrate webgl canvas -->
+<!-- build sync 194: handle window resize -->
