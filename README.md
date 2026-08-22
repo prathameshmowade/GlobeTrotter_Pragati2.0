@@ -219,3 +219,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 246: build city detail -->
 <!-- build sync 247: render city hero -->
 <!-- build sync 248: show best spots -->
+<!-- build sync 249: add book destination -->
