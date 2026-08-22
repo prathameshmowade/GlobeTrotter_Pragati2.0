@@ -244,3 +244,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 271: add trip tabs -->
 <!-- build sync 272: build itinerary page -->
 <!-- build sync 273: add day selector -->
+<!-- build sync 274: render day schedule -->
