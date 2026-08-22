@@ -55,3 +55,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 82: add sorting utilities -->
 <!-- build sync 83: implement calculation helpers -->
 <!-- build sync 84: add status helpers -->
+<!-- build sync 85: create color resolver -->
