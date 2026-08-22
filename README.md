@@ -182,3 +182,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 209: tweak brand logo -->
 <!-- build sync 210: finalize ui components -->
 <!-- build sync 211: create auth layout -->
+<!-- build sync 212: style auth container -->
