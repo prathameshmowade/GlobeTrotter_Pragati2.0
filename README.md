@@ -64,3 +64,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 91: optimize format strings -->
 <!-- build sync 92: add error logger -->
 <!-- build sync 93: clean helper exports -->
+<!-- build sync 94: benchmark formatting utils -->
