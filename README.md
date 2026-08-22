@@ -47,3 +47,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 74: add date formatters -->
 <!-- build sync 75: create currency helper -->
 <!-- build sync 76: add slug generator -->
+<!-- build sync 77: create duration formatter -->
