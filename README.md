@@ -147,3 +147,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 174: add cache headers -->
 <!-- build sync 175: refactor client adapter -->
 <!-- build sync 176: add seed endpoint -->
+<!-- build sync 177: handle seed requests -->
