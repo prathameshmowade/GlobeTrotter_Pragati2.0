@@ -179,3 +179,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 206: refactor nav icons -->
 <!-- build sync 207: test menu transitions -->
 <!-- build sync 208: add tooltip wrappers -->
+<!-- build sync 209: tweak brand logo -->
