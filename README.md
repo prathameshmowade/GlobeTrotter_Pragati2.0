@@ -97,3 +97,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 124: seed trending tags -->
 <!-- build sync 125: finalize mock datasets -->
 <!-- build sync 126: create auth store -->
+<!-- build sync 127: add login action -->
