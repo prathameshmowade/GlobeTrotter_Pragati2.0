@@ -287,3 +287,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 314: add analytics cards -->
 <!-- build sync 315: render user table -->
 <!-- build sync 316: build share page -->
+<!-- build sync 317: generate public slug -->
