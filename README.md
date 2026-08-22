@@ -134,3 +134,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 161: implement insert queries -->
 <!-- build sync 162: add update queries -->
 <!-- build sync 163: implement delete queries -->
+<!-- build sync 164: create server client -->
