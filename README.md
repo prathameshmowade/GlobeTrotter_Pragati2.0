@@ -224,3 +224,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 251: add travel tips -->
 <!-- build sync 252: filter by continent -->
 <!-- build sync 253: sort by popularity -->
+<!-- build sync 254: add empty states -->
