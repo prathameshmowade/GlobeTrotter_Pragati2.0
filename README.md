@@ -161,3 +161,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 188: add sidebar items -->
 <!-- build sync 189: implement active indicator -->
 <!-- build sync 190: style collapse button -->
+<!-- build sync 191: add mobile drawer -->
