@@ -144,3 +144,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 171: handle auth exceptions -->
 <!-- build sync 172: log database queries -->
 <!-- build sync 173: optimize server queries -->
+<!-- build sync 174: add cache headers -->
