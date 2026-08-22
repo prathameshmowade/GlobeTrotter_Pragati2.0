@@ -104,3 +104,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 131: create theme store -->
 <!-- build sync 132: add theme switcher -->
 <!-- build sync 133: persist theme mode -->
+<!-- build sync 134: create ui store -->
