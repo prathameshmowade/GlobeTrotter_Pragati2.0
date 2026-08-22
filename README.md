@@ -79,3 +79,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 106: add activity catalog -->
 <!-- build sync 107: seed cultural activities -->
 <!-- build sync 108: seed food tours -->
+<!-- build sync 109: seed adventure spots -->
