@@ -248,3 +248,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 275: create activity modal -->
 <!-- build sync 276: add new activity -->
 <!-- build sync 277: implement delete activity -->
+<!-- build sync 278: build timeline page -->
