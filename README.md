@@ -274,3 +274,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 301: render feed posts -->
 <!-- build sync 302: implement like button -->
 <!-- build sync 303: add comment form -->
+<!-- build sync 304: render comment list -->
