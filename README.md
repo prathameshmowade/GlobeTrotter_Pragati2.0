@@ -229,3 +229,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 256: tune grid transitions -->
 <!-- build sync 257: improve card responsiveness -->
 <!-- build sync 258: add skeleton loading -->
+<!-- build sync 259: refine search debounce -->
