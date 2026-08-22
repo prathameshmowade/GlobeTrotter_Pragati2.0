@@ -277,3 +277,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 304: render comment list -->
 <!-- build sync 305: build calendar page -->
 <!-- build sync 306: render month grid -->
+<!-- build sync 307: highlight trip days -->
