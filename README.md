@@ -108,3 +108,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 135: add sidebar state -->
 <!-- build sync 136: implement modal controls -->
 <!-- build sync 137: add toast queue -->
+<!-- build sync 138: create trip store -->
