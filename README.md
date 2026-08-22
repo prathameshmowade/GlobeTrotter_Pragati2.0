@@ -256,3 +256,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 283: add status tags -->
 <!-- build sync 284: calculate trip duration -->
 <!-- build sync 285: handle empty itinerary -->
+<!-- build sync 286: add quick edit -->
