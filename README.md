@@ -74,3 +74,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 101: seed newyork destination -->
 <!-- build sync 102: seed rome destination -->
 <!-- build sync 103: seed swiss destination -->
+<!-- build sync 104: seed cairo destination -->
