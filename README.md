@@ -238,3 +238,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 265: add destination input -->
 <!-- build sync 266: add date range -->
 <!-- build sync 267: add budget input -->
+<!-- build sync 268: add trip companions -->
