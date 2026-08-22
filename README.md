@@ -149,3 +149,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 176: add seed endpoint -->
 <!-- build sync 177: handle seed requests -->
 <!-- build sync 178: validate database records -->
+<!-- build sync 179: sanitize query inputs -->
