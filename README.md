@@ -232,3 +232,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 259: refine search debounce -->
 <!-- build sync 260: polish explore experience -->
 <!-- build sync 261: build trips list -->
+<!-- build sync 262: render trip cards -->
