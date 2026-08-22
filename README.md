@@ -99,3 +99,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 126: create auth store -->
 <!-- build sync 127: add login action -->
 <!-- build sync 128: add signup action -->
+<!-- build sync 129: implement logout handler -->
