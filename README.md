@@ -194,3 +194,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 221: add confirm password -->
 <!-- build sync 222: implement signup submit -->
 <!-- build sync 223: add auth switch -->
+<!-- build sync 224: style auth cards -->
