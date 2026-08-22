@@ -154,3 +154,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 181: create header component -->
 <!-- build sync 182: add header navigation -->
 <!-- build sync 183: style navigation links -->
+<!-- build sync 184: add user dropdown -->
