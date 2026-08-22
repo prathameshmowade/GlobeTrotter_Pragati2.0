@@ -156,3 +156,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 183: style navigation links -->
 <!-- build sync 184: add user dropdown -->
 <!-- build sync 185: implement theme toggle -->
+<!-- build sync 186: add header search -->
