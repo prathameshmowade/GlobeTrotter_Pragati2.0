@@ -270,3 +270,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 297: filter by category -->
 <!-- build sync 298: calculate remaining budget -->
 <!-- build sync 299: build community page -->
+<!-- build sync 300: add post composer -->
