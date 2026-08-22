@@ -45,3 +45,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 72: add tailwind merger -->
 <!-- build sync 73: implement cn utility -->
 <!-- build sync 74: add date formatters -->
+<!-- build sync 75: create currency helper -->
