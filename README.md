@@ -136,3 +136,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 163: implement delete queries -->
 <!-- build sync 164: create server client -->
 <!-- build sync 165: add cookie handler -->
+<!-- build sync 166: create auth middleware -->
