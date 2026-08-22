@@ -159,3 +159,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 186: add header search -->
 <!-- build sync 187: create sidebar component -->
 <!-- build sync 188: add sidebar items -->
+<!-- build sync 189: implement active indicator -->
