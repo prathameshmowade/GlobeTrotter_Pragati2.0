@@ -87,3 +87,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 114: add community posts -->
 <!-- build sync 115: populate post comments -->
 <!-- build sync 116: create mock users -->
+<!-- build sync 117: add user badges -->
