@@ -176,3 +176,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 203: improve mobile navbar -->
 <!-- build sync 204: polish sidebar layout -->
 <!-- build sync 205: style header blur -->
+<!-- build sync 206: refactor nav icons -->
