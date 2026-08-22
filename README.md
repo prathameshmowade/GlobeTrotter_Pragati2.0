@@ -207,3 +207,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 234: add hero banner -->
 <!-- build sync 235: implement stats grid -->
 <!-- build sync 236: render active trips -->
+<!-- build sync 237: add quick action -->
