@@ -130,3 +130,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 157: create client fallback -->
 <!-- build sync 158: add query builder -->
 <!-- build sync 159: implement filter handler -->
+<!-- build sync 160: add select queries -->
