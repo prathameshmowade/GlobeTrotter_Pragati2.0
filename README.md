@@ -236,3 +236,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 263: add trip filters -->
 <!-- build sync 264: create new trip -->
 <!-- build sync 265: add destination input -->
+<!-- build sync 266: add date range -->
