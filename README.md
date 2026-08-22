@@ -52,3 +52,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 79: implement storage helper -->
 <!-- build sync 80: add debounce utility -->
 <!-- build sync 81: create filter helper -->
+<!-- build sync 82: add sorting utilities -->
