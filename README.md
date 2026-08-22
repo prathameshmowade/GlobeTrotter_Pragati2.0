@@ -141,3 +141,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 168: handle public routes -->
 <!-- build sync 169: add session refresh -->
 <!-- build sync 170: implement fallback database -->
+<!-- build sync 171: handle auth exceptions -->
