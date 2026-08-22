@@ -202,3 +202,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 229: improve auth mobile -->
 <!-- build sync 230: polish auth screens -->
 <!-- build sync 231: create main layout -->
+<!-- build sync 232: add app shell -->
