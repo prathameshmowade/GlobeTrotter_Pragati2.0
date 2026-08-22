@@ -300,3 +300,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 327: optimize next bundle -->
 <!-- build sync 328: tweak responsive breakpoints -->
 <!-- build sync 329: refine dark mode -->
+<!-- build sync 330: clean console warnings -->
