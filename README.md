@@ -83,3 +83,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 110: seed luxury stays -->
 <!-- build sync 111: add sample trips -->
 <!-- build sync 112: populate demo itinerary -->
+<!-- build sync 113: seed expense entries -->
