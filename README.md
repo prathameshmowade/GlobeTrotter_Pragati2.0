@@ -242,3 +242,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 269: save created trip -->
 <!-- build sync 270: build trip details -->
 <!-- build sync 271: add trip tabs -->
+<!-- build sync 272: build itinerary page -->
