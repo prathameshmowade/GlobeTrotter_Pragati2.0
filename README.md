@@ -94,3 +94,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 121: refine mock queries -->
 <!-- build sync 122: add sample reviews -->
 <!-- build sync 123: update image urls -->
+<!-- build sync 124: seed trending tags -->
