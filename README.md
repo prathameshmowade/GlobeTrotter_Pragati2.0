@@ -198,3 +198,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 225: add form validation -->
 <!-- build sync 226: handle auth redirects -->
 <!-- build sync 227: add password toggle -->
+<!-- build sync 228: style social buttons -->
