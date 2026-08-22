@@ -101,3 +101,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 128: add signup action -->
 <!-- build sync 129: implement logout handler -->
 <!-- build sync 130: persist auth state -->
+<!-- build sync 131: create theme store -->
