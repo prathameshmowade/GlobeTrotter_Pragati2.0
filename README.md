@@ -116,3 +116,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 143: add activity action -->
 <!-- build sync 144: implement remove activity -->
 <!-- build sync 145: add reorder activities -->
+<!-- build sync 146: create budget slice -->
