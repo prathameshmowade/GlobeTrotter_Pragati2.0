@@ -297,3 +297,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 324: tune font loading -->
 <!-- build sync 325: improve accessibility tags -->
 <!-- build sync 326: add meta tags -->
+<!-- build sync 327: optimize next bundle -->
