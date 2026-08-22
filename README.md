@@ -252,3 +252,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 279: render timeline view -->
 <!-- build sync 280: add time markers -->
 <!-- build sync 281: draw route line -->
+<!-- build sync 282: render activity icons -->
