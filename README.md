@@ -289,3 +289,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 316: build share page -->
 <!-- build sync 317: generate public slug -->
 <!-- build sync 318: render shared itinerary -->
+<!-- build sync 319: add copy button -->
