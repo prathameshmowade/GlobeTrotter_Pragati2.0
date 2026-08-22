@@ -261,3 +261,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 288: style time pills -->
 <!-- build sync 289: refine itinerary layout -->
 <!-- build sync 290: polish trip planner -->
+<!-- build sync 291: build budget page -->
