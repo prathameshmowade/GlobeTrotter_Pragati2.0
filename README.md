@@ -39,3 +39,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 66: add category enum -->
 <!-- build sync 67: refine user stats -->
 <!-- build sync 68: add search filters -->
+<!-- build sync 69: update typing definitions -->
