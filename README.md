@@ -70,3 +70,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 97: add global destinations -->
 <!-- build sync 98: seed tokyo destination -->
 <!-- build sync 99: seed paris destination -->
+<!-- build sync 100: seed bali destination -->
