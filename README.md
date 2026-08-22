@@ -43,3 +43,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 70: finalize data contracts -->
 <!-- build sync 71: create clsx helper -->
 <!-- build sync 72: add tailwind merger -->
+<!-- build sync 73: implement cn utility -->
