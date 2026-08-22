@@ -103,3 +103,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 130: persist auth state -->
 <!-- build sync 131: create theme store -->
 <!-- build sync 132: add theme switcher -->
+<!-- build sync 133: persist theme mode -->
