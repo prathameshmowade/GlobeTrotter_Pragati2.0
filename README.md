@@ -272,3 +272,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 299: build community page -->
 <!-- build sync 300: add post composer -->
 <!-- build sync 301: render feed posts -->
+<!-- build sync 302: implement like button -->
