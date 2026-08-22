@@ -217,3 +217,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 244: implement bookmark button -->
 <!-- build sync 245: add city ratings -->
 <!-- build sync 246: build city detail -->
+<!-- build sync 247: render city hero -->
