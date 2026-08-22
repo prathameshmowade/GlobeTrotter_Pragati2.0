@@ -283,3 +283,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 310: render user info -->
 <!-- build sync 311: add travel statistics -->
 <!-- build sync 312: display achievement badges -->
+<!-- build sync 313: build admin dashboard -->
