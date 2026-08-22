@@ -227,3 +227,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 254: add empty states -->
 <!-- build sync 255: optimize explore images -->
 <!-- build sync 256: tune grid transitions -->
+<!-- build sync 257: improve card responsiveness -->
