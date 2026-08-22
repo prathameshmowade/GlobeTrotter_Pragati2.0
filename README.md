@@ -246,3 +246,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 273: add day selector -->
 <!-- build sync 274: render day schedule -->
 <!-- build sync 275: create activity modal -->
+<!-- build sync 276: add new activity -->
