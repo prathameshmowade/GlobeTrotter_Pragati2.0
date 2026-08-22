@@ -222,3 +222,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 249: add book destination -->
 <!-- build sync 250: implement weather widget -->
 <!-- build sync 251: add travel tips -->
+<!-- build sync 252: filter by continent -->
