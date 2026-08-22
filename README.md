@@ -68,3 +68,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 95: finalize core helpers -->
 <!-- build sync 96: create mock database -->
 <!-- build sync 97: add global destinations -->
+<!-- build sync 98: seed tokyo destination -->
