@@ -167,3 +167,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 194: handle window resize -->
 <!-- build sync 195: add fallback canvas -->
 <!-- build sync 196: create vanta clouds -->
+<!-- build sync 197: setup threejs canvas -->
