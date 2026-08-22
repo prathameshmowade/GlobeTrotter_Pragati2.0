@@ -266,3 +266,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 293: render budget progress -->
 <!-- build sync 294: implement expense chart -->
 <!-- build sync 295: add expense modal -->
+<!-- build sync 296: create new expense -->
