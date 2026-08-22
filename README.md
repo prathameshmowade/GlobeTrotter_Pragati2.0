@@ -188,3 +188,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 215: add password input -->
 <!-- build sync 216: implement login submit -->
 <!-- build sync 217: add demo credentials -->
+<!-- build sync 218: handle login errors -->
