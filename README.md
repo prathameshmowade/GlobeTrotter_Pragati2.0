@@ -250,3 +250,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 277: implement delete activity -->
 <!-- build sync 278: build timeline page -->
 <!-- build sync 279: render timeline view -->
+<!-- build sync 280: add time markers -->
