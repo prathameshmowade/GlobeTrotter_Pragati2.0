@@ -114,3 +114,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 141: add delete trip -->
 <!-- build sync 142: create itinerary slice -->
 <!-- build sync 143: add activity action -->
+<!-- build sync 144: implement remove activity -->
