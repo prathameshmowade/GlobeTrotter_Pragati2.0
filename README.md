@@ -196,3 +196,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 223: add auth switch -->
 <!-- build sync 224: style auth cards -->
 <!-- build sync 225: add form validation -->
+<!-- build sync 226: handle auth redirects -->
