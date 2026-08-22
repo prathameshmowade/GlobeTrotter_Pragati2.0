@@ -77,3 +77,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 104: seed cairo destination -->
 <!-- build sync 105: seed sydney destination -->
 <!-- build sync 106: add activity catalog -->
+<!-- build sync 107: seed cultural activities -->
