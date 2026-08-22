@@ -151,3 +151,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 178: validate database records -->
 <!-- build sync 179: sanitize query inputs -->
 <!-- build sync 180: finalize backend layer -->
+<!-- build sync 181: create header component -->
