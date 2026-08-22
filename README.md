@@ -200,3 +200,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 227: add password toggle -->
 <!-- build sync 228: style social buttons -->
 <!-- build sync 229: improve auth mobile -->
+<!-- build sync 230: polish auth screens -->
