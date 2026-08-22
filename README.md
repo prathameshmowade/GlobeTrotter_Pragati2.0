@@ -213,3 +213,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <!-- build sync 240: add search bar -->
 <!-- build sync 241: implement category filters -->
 <!-- build sync 242: render destination grid -->
+<!-- build sync 243: add city card -->
